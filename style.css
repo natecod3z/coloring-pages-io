@@ -10,6 +10,9 @@ body {
 
 h1 {
   background-image: url("rainbow.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
 }
 
 h1 {
@@ -37,6 +40,9 @@ li a {
 
 li a:hover {
   background-image: url("rainbow.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
   color: white;
 }
 
