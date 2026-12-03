@@ -39,7 +39,7 @@ li a {
 }
 
 li a:hover {
-  background-image: url("rainbow.jpg");
+  background-image: url("../images/rainbow.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
