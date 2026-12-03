@@ -47,7 +47,7 @@ li a:hover {
 }
 
 .active {
-  background-image: url("rainbow.jpg");
+  background-image: url("../images/rainbow.jpg");
   color: white;
 }
 
