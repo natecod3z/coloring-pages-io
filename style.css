@@ -20,5 +20,44 @@ body {
   font-family: 'Nunito', sans-serif;
 }
 
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 200px;
+  background-color: #f1f1f1;
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-image: url("rainbow.jpg");
+  color: white;
+}
+
+.active {
+  background-image: url("rainbow.jpg");
+  color: white;
+}
+
+ul {
+  border: 1px solid #555555;
+}
+
+li {
+  text-align: center;
+  border-bottom: 1px solid #555555;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+
 
 
