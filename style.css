@@ -24,10 +24,10 @@ h1 {
   text-shadow: 2px 2px 5px black;
 }
 
-a {
-  display: block;
+.link-container {
   text-align: center;
 }
+
 
 body {
   font-family: 'Nunito', sans-serif;
